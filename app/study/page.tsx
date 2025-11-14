@@ -11,6 +11,7 @@ export default function StudyRoomPage() {
   const [provider, setProvider] = useState<Provider>('jitsi')
   const [roomName, setRoomName] = useState('study-connect-demo')
   const [roomUrl, setRoomUrl] = useState('')
+  const [participantStreams, setParticipantStreams] = useState<MediaStream[]>([])
 
   return (
     <div className="space-y-4">
@@ -68,7 +69,7 @@ export default function StudyRoomPage() {
       <div className="mt-8 space-y-2">
         <h2 className="text-xl font-semibold">로컬 영상 분석(OpenCV.js)</h2>
         <p className="text-sm text-gray-600">브라우저에서 OpenCV.js로 별도 카메라 스트림을 받아 엣지 검출을 수행합니다.</p>
-        <LocalCvPreview />
+        <LocalCvPreview participantStreams={participantStreams} />
       </div>
     </div>
   )
