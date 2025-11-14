@@ -1,3 +1,4 @@
+/* eslint-disable */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -9,5 +10,32 @@ html, body, #__next {
 body {
   @apply bg-gradient-to-br from-violet-50 via-purple-50 via-fuchsia-50 to-pink-50 text-gray-900;
   background-attachment: fixed;
+}
+
+.rbc-calendar {
+  border-radius: 1.5rem;
+  background-color: white;
+}
+
+.rbc-toolbar button {
+  border-radius: 9999px;
+  border-color: rgb(196 181 253);
+  color: rgb(109 40 217);
+}
+
+.rbc-toolbar button.rbc-active,
+.rbc-toolbar button:focus {
+  background: linear-gradient(90deg, #7c3aed, #c026d3);
+  color: white;
+  border-color: transparent;
+}
+
+.rbc-event {
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  border: none;
+}
+
+.rbc-today {
+  background-color: rgba(224, 231, 255, 0.5);
 }
 

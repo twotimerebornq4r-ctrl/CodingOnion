@@ -1,0 +1,11 @@
+[
+  {
+    "id": "6aae2fcb-d32f-4539-8246-b08ced54d90f",
+    "name": "안지건",
+    "email": "jigeonan758@gmail.com",
+    "passwordHash": "$2a$10$MdS4sfh2fXziFO4mD/bnuudzXn9zMzeuh1tZ3GCqXS2K7lkF4AGoy",
+    "role": "멘티",
+    "image": null,
+    "createdAt": "2025-11-14T08:47:35.512Z"
+  }
+]

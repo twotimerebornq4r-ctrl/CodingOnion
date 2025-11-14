@@ -71,8 +71,10 @@ export default function CalendarPage() {
         </button>
       </div>
 
-      <div className="h-[70vh] border rounded-md p-2">
+      <div className="h-[70vh] min-h-[520px] rounded-2xl border-2 border-violet-100 bg-white/90 p-4 shadow-inner shadow-violet-100">
         <RBCalendar
+          style={{ height: '100%' }}
+          className="text-sm"
           localizer={localizer}
           events={events}
           defaultView={Views.WEEK}
